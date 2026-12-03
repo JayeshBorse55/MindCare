@@ -1,0 +1,26 @@
+# ---------- Dependencies ----------
+node_modules/
+
+# ---------- Build output ----------
+dist/
+build/
+target/
+*.class
+
+# ---------- Secrets (never commit) ----------
+.env
+.env.*
+!.env.example
+**/src/main/resources/application.properties
+**/src/main/resources/application-*.properties
+
+# ---------- Logs ----------
+*.log
+npm-debug.log*
+
+# ---------- IDE / OS ----------
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
